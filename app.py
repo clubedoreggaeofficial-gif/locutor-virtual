@@ -140,7 +140,7 @@ def escolher_roteiro_maya(agora):
     escolha = random.choice(("2", "3", "4"))
     return falas.get(escolha), f"Fala {escolha}"
     def escolher_roteiro_fernando(agora):
-    hora_str = formatar_hora_falada(agora)
+        hora_str = formatar_hora_falada(agora)
     seq_musicas, primeira_musica = pegar_ultimas_4_musicas()
     c1, c2, c3 = random.sample(CIDADES_REGGAE, 3)
     cidades_str = f"{c1}, {c2} e {c3}"
